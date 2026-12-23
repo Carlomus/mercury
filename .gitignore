@@ -205,6 +205,5 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
-img_decisions.md
-image.nvim/
-snacks.nvim/
+
+.DS_store
